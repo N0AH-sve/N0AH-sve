@@ -7,7 +7,9 @@
 
 ## 🇬🇧 English
 
-**Open to work:** I am looking for a work-study position (apprenticeship) and for any opportunity to work on real projects, including freelance missions.
+**Open to work:** I am looking for a fixed-term (CDD) or permanent (CDI) position, remote or on site, and I am also open to freelance missions.
+
+[Email](mailto:noahsavoye.pro@gmail.com) | [LinkedIn](https://www.linkedin.com/in/noahsavoye)
 
 I build AI tooling that runs on-premise: nothing leaves the machine, every choice is measured, and every repair action is validated before it runs.
 
@@ -27,7 +29,9 @@ Also: C and C++ systems work from Epitech ([zappy](https://github.com/N0AH-sve/z
 
 ## 🇪🇸 Español
 
-**Disponible:** busco un contrato de formación en alternancia (apprentissage) y cualquier oportunidad de trabajar en proyectos reales, incluidas misiones freelance.
+**Disponible:** busco un contrato temporal (CDD) o indefinido (CDI), en remoto o presencial, y también estoy abierto a misiones freelance.
+
+[Email](mailto:noahsavoye.pro@gmail.com) | [LinkedIn](https://www.linkedin.com/in/noahsavoye)
 
 Desarrollo herramientas de IA que se ejecutan en local: nada sale de la máquina, cada elección se mide y cada acción de reparación se valida antes de ejecutarse.
 
@@ -47,7 +51,9 @@ También: sistemas en C y C++ de Epitech ([zappy](https://github.com/N0AH-sve/za
 
 ## 🇫🇷 Français
 
-**Disponible :** je suis toujours à la recherche d'une alternance (apprentissage) et de toute occasion de travailler sur des projets réels, y compris des missions freelance.
+**Disponible :** je cherche un CDD ou un CDI, en remote ou sur site, et je suis aussi ouvert aux missions freelance.
+
+[Email](mailto:noahsavoye.pro@gmail.com) | [LinkedIn](https://www.linkedin.com/in/noahsavoye)
 
 Je construis des outils d'IA qui tournent en local : rien ne quitte la machine, chaque choix est mesuré et chaque action de réparation est validée avant d'être exécutée.
 
